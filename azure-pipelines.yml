@@ -13,6 +13,13 @@ variables:
   artifactName: "spring-petclinic-$(currentDate)"
 
 
+resources:
+  repositories:
+    - repository: githubRepo
+      type: github
+      name: FunkyGhost/spring-petclinic
+      endpoint: github.com_FunkyGhost
+
 steps:
 # - script: echo Hello, world!
 #   displayName: 'Run a one-line script'
